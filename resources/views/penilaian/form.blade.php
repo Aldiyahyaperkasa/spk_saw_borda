@@ -36,7 +36,7 @@
                                value="{{ $penilaian[$k->id] ?? '' }}"
                                min="0" max="100" required
                                placeholder="0"
-                               class="w-24 px-6 py-4 bg-slate-50 border-none rounded-2xl text-center text-lg font-black text-brand-primary focus:ring-4 focus:ring-brand-primary/10 transition-all placeholder:text-slate-200">
+                               class="w-24 px-6 py-4 bg-white/70 backdrop-blur border-none rounded-2xl text-center text-lg font-black text-brand-primary focus:ring-4 focus:ring-brand-primary/10 transition-all placeholder:text-slate-200">
                         <span class="absolute -top-2 -right-2 bg-white border border-slate-100 text-[9px] font-black px-2 py-1 rounded-lg shadow-sm">/100</span>
                     </div>
                 </div>
@@ -46,7 +46,7 @@
 
         <!-- Tombol Simpan -->
         <div class="mt-10 flex justify-center">
-            <button type="submit" class="bg-brand-900 text-white px-12 py-5 rounded-[2rem] text-xs font-black uppercase tracking-[0.2em] hover:bg-brand-primary hover:shadow-2xl hover:shadow-brand-primary/40 transition-all flex items-center gap-4 group">
+            <button type="submit" class="bg-brand-primary hover:bg-brand-secondary text-white px-12 py-5 rounded-[2rem] text-xs font-black uppercase tracking-[0.2em] hover:bg-brand-primary hover:shadow-2xl hover:shadow-brand-primary/40 transition-all flex items-center gap-4 group">
                 <i data-lucide="save" class="w-5 h-5 group-hover:scale-125 transition-transform"></i>
                 Simpan Penilaian Alternatif
             </button>

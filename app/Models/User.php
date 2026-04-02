@@ -17,14 +17,21 @@ class User extends Authenticatable
     protected $fillable = [
         'name',
         'role',
+        'email',
+        'password',
     ];
 
     // Kosongkan ini karena kolomnya tidak ada di DB Anda
-    protected $hidden = [];
+    protected $hidden = ['password', 'remember_token'];
 
     // Hapus atau komentari fungsi casts karena kolom password/email tidak ada
     protected function casts(): array
     {
         return [];
+    }
+    
+    public function penilaians()
+    {
+        return $this->hasMany(Penilaian::class, 'user_id');
     }
 }
